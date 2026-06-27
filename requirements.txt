@@ -1,0 +1,9 @@
+torch
+transformers
+bitsandbytes
+peft
+numpy
+pandas
+scikit-learn
+datasets
+tqdm
